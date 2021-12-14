@@ -7,8 +7,8 @@
   * A strongly typed programming language that builds on JavaScript.
 
 ### Location
-* [React-Native Get Location](https://www.npmjs.com/package/react-native-get-location)
-  * Returns a location object with properties such as latitude and longitude.
+* [Expo Location](https://docs.expo.dev/versions/latest/sdk/location)
+  * Returns a location object with coordinates.
 
 ### Weather API
 * [OpenWeather](https://openweathermap.org/current)
