@@ -1,12 +1,12 @@
 ## Tier 1 (MVP)
 ### As a user, I should be able to:
+* Create and log into my account.
 * Provide my location or a zip code in order to get personalized results.
 * Get outfit recommendations based on the current weather at my given location.
 * View multiple outfit options as images on a feed.
 
 ## Tier 2
 ### As a user, I should be able to:
-* Create and log into my account.
 * Upload images of my own clothing.
 * Get outfit recommendations using items from my own wardrobe.
 * Save recommended outfits to my account so that I can view them later.
